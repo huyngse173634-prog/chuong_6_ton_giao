@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sống Tốt Đời Đẹp Đạo - Tôn Giáo Đồng Hành Cùng Dân Tộc</title>
+    <!-- Nhúng thư viện Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Tạo hiệu ứng nền giấy cũ hoài niệm bằng CSS */
+        body {
+            background-color: #f7f4eb;
+            background-image: radial-gradient(#e1dacb 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        /* Giúp cuộn trang mượt mà khi bấm menu */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-stone-800 font-sans antialiased pt-16">
+
+   <!-- 1. THANH ĐIỀU HƯỚNG (NAVBAR) - CỐ ĐỊNH TRÊN CÙNG -->
+    <nav class="fixed top-0 left-0 right-0 bg-stone-100/90 border-b border-stone-300 backdrop-blur-md z-50 shadow-sm">
+        <div class="container mx-auto max-w-5xl px-4 h-14 flex items-center justify-between">
+            <div class="font-bold text-stone-900 text-xs md:text-base tracking-tight flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-red-700"></span> Sản phẩm sáng tạo — Chương 6
+            </div>
+            <!-- Đã tách riêng Lịch sử và Tôn giáo, tối ưu khoảng cách hiển thị -->
+            <div class="flex flex-wrap items-center gap-0.5 md:gap-1.5 text-[10px] md:text-sm font-bold">
+                <a href="#trang-chu" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Trang chủ</a>
+                <a href="#tong-quan" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Tổng quan</a>
+                
+                <!-- Mục Lịch sử (Nguồn gốc) đứng riêng -->
+                <a href="#nguon-goc" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Lịch sử</a>
+                
+                <!-- Mục Tôn giáo đứng riêng -->
+                <a href="#ton-giao-vn" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Tôn giáo</a>
+                
+                <!-- Mục Chính sách -->
+                <a href="#chinh-sach" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Chính sách</a>
+                
+                <!-- Mục Xã hội (Liên kết đến phần đóng góp tôn giáo hiện đại) -->
+                <a href="#phat-huy-ton-giao" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Xã hội</a>
+                
+                <a href="#timeline" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Timeline</a>
+                <a href="#nguon-tham-khao" class="px-1.5 py-1.5 rounded-md text-stone-600 hover:text-red-700 hover:bg-stone-200/60 transition-all">Nguồn tham khảo</a>
+            </div>
+        </div>
+    </nav>
+    <!-- 2. PHẦN TRANG CHỦ (HERO SECTION) -->
+    <section id="trang-chu" class="container mx-auto max-w-5xl px-4 pt-16 pb-8 text-center border-b border-stone-300/60 scroll-mt-20">
+        <span class="text-xs uppercase tracking-widest text-amber-700 font-bold">Chủ đề nghiên cứu</span>
+        <h1 class="text-2xl md:text-4xl font-extrabold text-stone-900 mt-2 mb-4 tracking-tight uppercase leading-tight">
+            Sống tốt đời, đẹp đạo <br class="inline md:hidden"> <span class="text-red-700">—</span> Tôn giáo đồng hành cùng dân tộc
+        </h1>
+        <p class="text-stone-600 max-w-2xl mx-auto text-xs md:text-sm italic mb-6 leading-relaxed">
+            Hệ thống hóa tiến trình lịch sử, quan điểm và chính sách tôn giáo của Đảng, Nhà nước Việt Nam qua các thời kỳ, khẳng định giá trị tôn giáo đồng hành cùng dòng chảy dân tộc.
+        </p>
+    </section>
+<!-- 1.5 PHẦN TỔNG QUAN & DẪN NHẬP (ĐÃ KHẮC PHỤC LỖI ĐUÔI FILE) -->
+    <section id="tong-quan" class="container mx-auto max-w-5xl px-4 pt-12 pb-12 border-b border-stone-300/60 scroll-mt-20">
+        <div class="bg-white border border-stone-300 rounded-2xl p-6 md:p-8 shadow-sm">
+            
+            <!-- Tiêu đề phần -->
+            <div class="flex items-center gap-3 mb-8 pb-4 border-b border-stone-200">
+                <span class="text-3xl">📌</span>
+                <div>
+                    <h2 class="text-xl md:text-2xl font-black text-stone-900 uppercase tracking-wide">1. Mở đầu & Dẫn nhập</h2>
+                    <p class="text-xs text-stone-500 italic mt-0.5">Bức tranh toàn cảnh về sự hòa hợp tôn giáo tại Việt Nam</p>
+                </div>
+            </div>
+
+            <!-- Bố cục Grid 2 cột -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- CỘT TRÁI (7/12): Hình ảnh minh họa & Lời dẫn nhập -->
+                <div class="lg:col-span-7 space-y-5">
+                    
+                    <!-- Bố cục 2 ảnh ngang -->
+                    <div class="grid grid-cols-2 gap-3">
+                        <!-- Ảnh 1: Phật giáo -->
+                        <div class="group relative overflow-hidden rounded-xl border border-stone-200 aspect-[4/3] bg-stone-100 shadow-sm">
+                            <img src="Phat_giao.jpg" 
+                                 alt="Đại lễ Phật giáo" class="w-full h-full object-cover group-hover:scale-[103%] transition-transform duration-500">
+                            <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-2 text-center">
+                                <span class="text-xs font-bold text-stone-100 tracking-wide">Phật giáo</span>
+                            </div>
+                        </div>
+
+                        <!-- Ảnh 2: Công giáo (Đã sửa từ .jpg thành .png theo đúng ảnh hệ thống) -->
+                        <div class="group relative overflow-hidden rounded-xl border border-stone-200 aspect-[4/3] bg-stone-100 shadow-sm">
+                            <img src="Cong_giao.png" 
+                                 alt="Thánh lễ Công giáo" class="w-full h-full object-cover group-hover:scale-[103%] transition-transform duration-500">
+                            <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-2 text-center">
+                                <span class="text-xs font-bold text-stone-100 tracking-wide">Công giáo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nội dung chữ dẫn nhập bên dưới ảnh -->
+                    <div class="space-y-4 text-stone-700 text-sm md:text-base leading-relaxed">
+                        <p>
+                            Việt Nam là một quốc gia có đời sống tâm linh vô cùng phong phú và là nơi giao lưu của nhiều luồng văn hóa thế giới. Các tôn giáo ở nước ta luôn sở hữu sự đa dạng lớn về nguồn gốc lẫn truyền thống lịch sử.
+                        </p>
+                        <div class="p-4 bg-amber-50/50 border-l-4 border-amber-700 rounded-r-xl my-4">
+                            <p class="font-semibold text-stone-900 mb-1">🕊️ Tinh thần hòa hợp dân tộc:</p>
+                            Đặc điểm nổi bật nhất mang tính lịch sử là tín đồ của các tôn giáo khác nhau cùng chung sống hòa bình, tôn trọng niềm tin của nhau và <strong class="text-red-700 font-bold bg-red-50 px-1 rounded">chưa từng xảy ra xung đột hay chiến tranh tôn giáo</strong>.
+                        </div>
+                        <p>
+                            Không có một tôn giáo nào du nhập vào nước ta mà không mang dấu ấn hoặc chịu ảnh hưởng từ bản sắc văn hóa gốc của người Việt Nam. Đa số đồng bào có đạo đều mang tinh thần yêu nước sâu sắc, hướng đến đích đến chân chính là sống <strong class="text-stone-900 font-bold">"Tốt đời, đẹp đạo"</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CỘT PHẢI (5/12): Số liệu thống kê và Các thẻ Tôn giáo -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="grid grid-cols-3 gap-3">
+                        <div class="border border-stone-200 bg-stone-50/60 p-3 rounded-xl text-center shadow-sm">
+                            <span class="text-lg">🗺️</span>
+                            <div class="text-xl font-black text-red-700 mt-1">13</div>
+                            <div class="text-[10px] text-stone-500 font-medium leading-tight mt-0.5">Tôn giáo pháp nhân</div>
+                        </div>
+                        <div class="border border-stone-200 bg-stone-50/60 p-3 rounded-xl text-center shadow-sm">
+                            <span class="text-lg">👥</span>
+                            <div class="text-xl font-black text-stone-900 mt-1">~24M</div>
+                            <div class="text-[10px] text-stone-500 font-medium leading-tight mt-0.5">Tín đồ cả nước</div>
+                        </div>
+                        <div class="border border-stone-200 bg-stone-50/60 p-3 rounded-xl text-center shadow-sm">
+                            <span class="text-lg">🕌</span>
+                            <div class="text-xl font-black text-amber-800 mt-1">>23k</div>
+                            <div class="text-[10px] text-stone-500 font-medium leading-tight mt-0.5">Cơ sở thờ tự</div>
+                        </div>
+                    </div>
+
+                    <!-- Danh sách 13 tôn giáo -->
+                    <div class="border border-stone-200 rounded-xl p-4 bg-white shadow-sm">
+                        <span class="text-xs font-bold text-stone-500 uppercase tracking-wider block mb-3">
+                            📋 Danh sách 13 tôn giáo được công nhận:
+                        </span>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Phật giáo</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Công giáo</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Tin lành</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Cao Đài</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">P.G Hòa Hảo</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Hồi giáo</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Tứ Ân Hiếu Nghĩa</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Bửu Sơn Kỳ Hương</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Baha'i</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Minh Lý Đạo</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Minh Sư Đạo</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Tịnh độ Cư sĩ</span>
+                            <span class="text-[11px] px-2 py-1 bg-stone-100 text-stone-700 font-medium rounded border border-stone-200/60">Bà-la-môn</span>
+                        </div>
+                        <span class="text-[10px] text-stone-400 italic block mt-3 text-right">Nguồn: Ban Tôn giáo Chính phủ</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- KHỐI BỔ SUNG: DỮ LIỆU THỊ GIÁC ĐẠI CHÚNG -->
+    <section id="thong-ke-thi-giac" class="container mx-auto max-w-5xl px-4 pt-4 pb-12 border-b border-stone-300/60">
+        <div class="bg-white border border-stone-300 rounded-2xl p-6 shadow-sm">
+            <div class="flex items-center gap-2 mb-6">
+                <span class="text-lg">📊</span>
+                <h4 class="text-xs font-black text-stone-700 uppercase tracking-wider">Tỷ lệ phân bổ & Quy mô tín đồ cốt lõi</h4>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <!-- Cột trái: Biểu đồ thanh tiến trình -->
+                <div class="space-y-4">
+                    <h5 class="text-xs font-bold text-stone-500 uppercase tracking-wide mb-2">Ước tính tỷ lệ trong tổng số tín đồ:</h5>
+                    
+                    <!-- Phật giáo -->
+                    <div class="space-y-1">
+                        <div class="flex justify-between text-xs font-bold text-stone-800">
+                            <span class="flex items-center gap-1.5">🌸 Phật giáo</span>
+                            <span>Khoảng 46%</span>
+                        </div>
+                        <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden border border-stone-200">
+                            <div class="bg-amber-600 h-full rounded-full" style="width: 46%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Công giáo -->
+                    <div class="space-y-1">
+                        <div class="flex justify-between text-xs font-bold text-stone-800">
+                            <span class="flex items-center gap-1.5">✝️ Công giáo</span>
+                            <span>Khoảng 29%</span>
+                        </div>
+                        <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden border border-stone-200">
+                            <div class="bg-blue-600 h-full rounded-full" style="width: 29%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Tin Lành -->
+                    <div class="space-y-1">
+                        <div class="flex justify-between text-xs font-bold text-stone-800">
+                            <span class="flex items-center gap-1.5">⛪ Tin Lành</span>
+                            <span>Khoảng 5%</span>
+                        </div>
+                        <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden border border-stone-200">
+                            <div class="bg-emerald-600 h-full rounded-full" style="width: 5%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Các tôn giáo khác -->
+                    <div class="space-y-1">
+                        <div class="flex justify-between text-xs font-bold text-stone-800">
+                            <span class="flex items-center gap-1.5">☀️ Cao Đài, Hòa Hảo, Hồi Giáo...</span>
+                            <span>Khoảng 20%</span>
+                        </div>
+                        <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden border border-stone-200">
+                            <div class="bg-stone-500 h-full rounded-full" style="width: 20%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Ghi chú bản đồ phân bổ địa lý -->
+                <div class="bg-stone-50 border border-stone-200 rounded-xl p-4 space-y-3.5">
+                    <h5 class="text-xs font-bold text-stone-900 uppercase tracking-wide flex items-center gap-1.5 text-red-800">
+                        📍 Đặc điểm phân bổ địa lý
+                    </h5>
+                    <div class="space-y-2.5 text-xs text-stone-600 leading-relaxed">
+                        <p class="flex items-start gap-2">
+                            <span class="text-stone-400 mt-0.5">•</span>
+                            <span><strong>Phật giáo:</strong> Phổ biến rộng khắp cả 3 miền Bắc, Trung, Nam, gắn liền với văn hóa làng xã truyền thống.</span>
+                        </p>
+                        <p class="flex items-start gap-2 border-t border-stone-200/60 pt-2">
+                            <span class="text-stone-400 mt-0.5">•</span>
+                            <span><strong>Công giáo & Tin Lành:</strong> Tập trung đông tại vùng đồng bằng Bắc Bộ, miền Đông Nam Bộ và khu vực Tây Nguyên.</span>
+                        </p>
+                        <p class="flex items-start gap-2 border-t border-stone-200/60 pt-2">
+                            <span class="text-stone-400 mt-0.5">•</span>
+                            <span><strong>Cao Đài & Hòa Hảo:</strong> Tôn giáo nội sinh phát triển cực kỳ mạnh mẽ tại khu vực Tây Nam Bộ (Đồng bằng sông Cửu Long).</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 2. PHẦN NGUỒN GỐC CỦA TÔN GIÁO (BẤM ĐỂ HIỆN NỘI DUNG) -->
+    <section id="nguon-goc" class="container mx-auto max-w-5xl px-4 pt-12 pb-12 border-b border-stone-300/60 scroll-mt-20">
+        <h2 class="text-xl font-bold text-stone-900 mb-2 text-center uppercase tracking-wide">
+            Nguồn gốc của tôn giáo
+        </h2>
+        <p class="text-center text-xs text-stone-500 italic mb-8">Bấm trực tiếp vào từng nguồn gốc dưới đây để xem chi tiết</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Nguồn gốc tự nhiên -->
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-amber-700 cursor-pointer transition-all duration-300">
+                <div class="flex items-center justify-between mb-1">
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">🌱</span>
+                        <h3 class="font-bold text-stone-900 text-base">Nguồn gốc tự nhiên</h3>
+                    </div>
+                    <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                </div>
+                <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-sm leading-relaxed bg-stone-50 p-2.5 rounded">
+                    Con người chưa giải thích được các hiện tượng tự nhiên hung dữ hoặc bí ẩn (thiên tai, bão lũ, dịch bệnh), từ đó bất lực và thần thánh hóa các lực lượng tự nhiên để tìm kiếm sự che chở.
+                </div>
+            </div>
+
+            <!-- Nguồn gốc xã hội -->
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-amber-700 cursor-pointer transition-all duration-300">
+                <div class="flex items-center justify-between mb-1">
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">⚖️</span>
+                        <h3 class="font-bold text-stone-900 text-base">Nguồn gốc xã hội</h3>
+                    </div>
+                    <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                </div>
+                <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-sm leading-relaxed bg-stone-50 p-2.5 rounded">
+                    Xuất phát từ những áp bức, bất công, bất bình đẳng trong xã hội có giai cấp. Khi con người không tự giải phóng mình khỏi các thế lực xã hội độc tài, họ tìm đến tôn giáo như một sự an ủi, cứu rỗi ở thế giới bên kia.
+                </div>
+            </div>
+
+            <!-- Nguồn gốc nhận thức -->
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-amber-700 cursor-pointer transition-all duration-300">
+                <div class="flex items-center justify-between mb-1">
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">🧠</span>
+                        <h3 class="font-bold text-stone-900 text-base">Nguồn gốc nhận thức</h3>
+                    </div>
+                    <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                </div>
+                <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-sm leading-relaxed bg-stone-50 p-2.5 rounded">
+                    Trình độ nhận thức của con người đối với thế giới khách quan còn hạn chế. Khi khoa học chưa giải mã hoàn toàn các quy luật phức tạp, khoảng trống nhận thức đó thường được lấp đầy bằng các yếu tố tâm linh, siêu nhiên.
+                </div>
+            </div>
+
+            <!-- Nguồn gốc tâm lý -->
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-amber-700 cursor-pointer transition-all duration-300">
+                <div class="flex items-center justify-between mb-1">
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg">❤️</span>
+                        <h3 class="font-bold text-stone-900 text-base">Nguồn gốc tâm lý</h3>
+                    </div>
+                    <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                </div>
+                <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-sm leading-relaxed bg-stone-50 p-2.5 rounded">
+                    Đáp ứng nhu cầu tinh thần, củng cố niềm tin, hy vọng và giải tỏa những nỗi lo âu, sợ hãi trước cái chết, bệnh tật hoặc những rủi ro ngẫu nhiên phát sinh trong cuộc sống hàng ngày.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PHẦN CÁC TÔN GIÁO LỚN Ở VIỆT NAM -->
+    <section id="ton-giao-vn" class="container mx-auto max-w-5xl px-4 pt-12 pb-12 border-b border-stone-300/60 scroll-mt-20">
+        <h2 class="text-xl font-bold text-stone-900 mb-2 text-center uppercase tracking-wide">
+            Các tôn giáo lớn tại Việt Nam hiện nay
+        </h2>
+        <p class="text-center text-xs text-stone-500 italic mb-8">Bấm trực tiếp vào từng tôn giáo dưới đây để xem hình ảnh và thông tin chi tiết</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-red-700 hover:-translate-y-0.5 cursor-pointer transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-bold text-stone-900 text-base flex items-center gap-2">☸️ Phật giáo</h3>
+                        <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                    </div>
+                    
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 bg-stone-50 p-2.5 rounded space-y-3">
+                        <div class="overflow-hidden rounded-lg border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                            <img src="phat_giao_1.jpg" alt="Phật giáo Việt Nam" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-stone-600 text-xs leading-relaxed">
+                            Là tôn giáo có số lượng tín đồ đông đảo nhất tại Việt Nam. Phật giáo du nhập rất sớm, hòa quyện sâu sắc với văn hóa, phong tục và tư tưởng yêu nước, hộ quốc an dân của người Việt qua nhiều triều đại lịch sử.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-red-700 hover:-translate-y-0.5 cursor-pointer transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-bold text-stone-900 text-base flex items-center gap-2">✝️ Công giáo</h3>
+                        <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                    </div>
+                    
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 bg-stone-50 p-2.5 rounded space-y-3">
+                        <div class="overflow-hidden rounded-lg border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                            <img src="cong_giao_1.jpg" alt="Công giáo Việt Nam" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-stone-600 text-xs leading-relaxed">
+                            Du nhập vào Việt Nam từ khoảng thế kỷ XVI thông qua các giáo sĩ phương Tây. Hiện nay, Công giáo có hệ thống giáo phận, giáo xứ phủ rộng khắp cả nước với tinh thần kính Chúa yêu nước và các hoạt động bác ái xã hội mạnh mẽ.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-red-700 hover:-translate-y-0.5 cursor-pointer transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-bold text-stone-900 text-base flex items-center gap-2">📖 Tin Lành</h3>
+                        <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                    </div>
+                    
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 bg-stone-50 p-2.5 rounded space-y-3">
+                        <div class="overflow-hidden rounded-lg border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                            <img src="tin_lanh.png" alt="Tin Lành Việt Nam" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-stone-600 text-xs leading-relaxed">
+                            Truyền đạo vào Việt Nam từ đầu thế kỷ XX. Tôn giáo này có sự phát triển nhanh và phân bố đặc thù, đặc biệt tập trung nhiều ở khu vực Tây Nguyên, miền núi phía Bắc và các đô thị lớn.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-red-700 hover:-translate-y-0.5 cursor-pointer transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-bold text-stone-900 text-base flex items-center gap-2">👁️ Cao Đài</h3>
+                        <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                    </div>
+                    
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 bg-stone-50 p-2.5 rounded space-y-3">
+                        <div class="overflow-hidden rounded-lg border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                            <img src="cao_dai.png" alt="Đạo Cao Đài" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-stone-600 text-xs leading-relaxed">
+                            Là tôn giáo nội sinh được sáng lập tại miền Nam Việt Nam (Tây Ninh) vào năm 1926. Đạo Cao Đài mang tính dung hợp cao, kết hợp giáo lý của nhiều tôn giáo lớn như Phật giáo, Đạo giáo, Nho giáo và Công giáo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-red-700 hover:-translate-y-0.5 cursor-pointer transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-bold text-stone-900 text-base flex items-center gap-2">🌾 Phật giáo Hòa Hảo</h3>
+                        <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                    </div>
+                    
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 bg-stone-50 p-2.5 rounded space-y-3">
+                        <div class="overflow-hidden rounded-lg border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                            <img src="phat_giao_hh.jpg" alt="Phật giáo Hòa Hảo" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-stone-600 text-xs leading-relaxed">
+                            Tôn giáo nội sinh do Giáo chủ Huỳnh Phú Sổ sáng lập năm 1939 tại làng Hòa Hảo (An Giang). Đạo phát triển mạnh ở vùng Đồng bằng sông Cửu Long với đường lối tu hành cư sĩ, chú trọng làm lành lánh dữ và báo đáp tứ đại trọng ân.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="bg-white border border-stone-300 p-5 rounded-xl shadow-sm hover:border-red-700 hover:-translate-y-0.5 cursor-pointer transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-bold text-stone-900 text-base flex items-center gap-2">🌙 Hồi giáo</h3>
+                        <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                    </div>
+                    
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 bg-stone-50 p-2.5 rounded space-y-3">
+                        <div class="overflow-hidden rounded-lg border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                            <img src="hoi_giao.jpg" alt="Hồi giáo Việt Nam" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-stone-600 text-xs leading-relaxed">
+                            Gắn liền chủ yếu với đời sống văn hóa, xã hội của cộng đồng người dân tộc Chăm tại Việt Nam (chia thành nhóm Hồi giáo Chăm Bàni truyền thống và Hồi giáo Chăm Islam chính thống liên kết quốc tế).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="quan-diem-mac-lenin" class="container mx-auto max-w-5xl px-4 pt-12 pb-12 border-b border-stone-300/60 scroll-mt-20">
+        <div class="bg-white border border-stone-300 rounded-2xl p-6 md:p-8 shadow-sm">
+            
+            <div class="flex items-center gap-3 mb-8 pb-4 border-b border-stone-200">
+                <span class="text-3xl">📕</span>
+                <div>
+                    <h2 class="text-xl md:text-2xl font-black text-stone-900 uppercase tracking-wide"> Quan điểm của Chủ nghĩa Mác - Lênin</h2>
+                    <p class="text-xs text-stone-500 italic mt-0.5">Cơ sở lý luận khoa học về hiện tượng tôn giáo trong đời sống xã hội</p>
+                </div>
+            </div>
+
+            <div class="bg-stone-50 border border-stone-200 rounded-xl p-5 md:p-6 mb-8 space-y-4">
+                <h3 class="text-base font-bold text-stone-950 flex items-center gap-2">
+                    <span class="w-1.5 h-4 bg-red-700 rounded-full"></span>
+                    Bản chất của tôn giáo theo quan điểm Mác - Lênin
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm md:text-base text-stone-700 leading-relaxed">
+                    <p>
+                        Theo chủ nghĩa Mác – Lênin, tôn giáo là <strong class="text-stone-900 font-semibold">một hình thái ý thức xã hội</strong> phản ánh một cách hư ảo hiện thực khách quan. Thông qua tôn giáo, các lực lượng tự nhiên và xã hội được thần bí hóa thành các đấng siêu nhiên để con người tôn thờ.
+                    </p>
+                    <p>
+                        Chủ nghĩa Mác – Lênin cho rằng tôn giáo là một <strong class="text-stone-900 font-semibold">hiện tượng xã hội – văn hóa do con người sáng tạo ra</strong>, phản ánh nhu cầu, nguyện vọng và khát vọng của con người trong cuộc sống. Tuy nhiên, sau khi được tạo ra, con người lại có xu hướng lệ thuộc và phục tùng tôn giáo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <div class="lg:col-span-5 space-y-5">
+                    <h3 class="text-sm font-bold text-stone-500 uppercase tracking-wider mb-2">
+                        🧬 Ba tính chất cơ bản của tôn giáo
+                    </h3>
+                    
+                    <div class="border border-stone-200/80 rounded-xl p-4 bg-white hover:border-stone-300 transition-colors shadow-2xs">
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg p-2 bg-stone-100 text-stone-700 rounded-lg font-bold">01</span>
+                            <div>
+                                <h4 class="font-bold text-stone-900 text-sm md:text-base">Tính lịch sử</h4>
+                                <p class="text-xs md:text-sm text-stone-600 mt-1 leading-relaxed">
+                                    Tôn giáo hình thành, phát triển và biến đổi theo từng giai đoạn lịch sử, điều kiện kinh tế – xã hội khác nhau.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border border-stone-200/80 rounded-xl p-4 bg-white hover:border-stone-300 transition-colors shadow-2xs">
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg p-2 bg-stone-100 text-stone-700 rounded-lg font-bold">02</span>
+                            <div>
+                                <h4 class="font-bold text-stone-900 text-sm md:text-base">Tính quần chúng</h4>
+                                <p class="text-xs md:text-sm text-stone-600 mt-1 leading-relaxed">
+                                    Tôn giáo có số lượng tín đồ đông đảo, đáp ứng nhu cầu tinh thần của một bộ phận lớn nhân dân.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border border-stone-200/80 rounded-xl p-4 bg-white hover:border-stone-300 transition-colors shadow-2xs">
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg p-2 bg-stone-100 text-stone-700 rounded-lg font-bold">03</span>
+                            <div>
+                                <h4 class="font-bold text-stone-900 text-sm md:text-base">Tính chính trị</h4>
+                                <p class="text-xs md:text-sm text-stone-600 mt-1 leading-relaxed">
+                                    Trong xã hội có giai cấp, tôn giáo có thể bị các lực lượng chính trị lợi dụng phục vụ mục đích riêng.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-4">
+                    <h3 class="text-sm font-bold text-stone-500 uppercase tracking-wider mb-2">
+                        ⚖️ Quan điểm và Nguyên tắc giải quyết
+                    </h3>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-stone-200 rounded-xl p-4 bg-stone-50/40">
+                            <div class="text-xl mb-1">⏳</div>
+                            <h4 class="font-bold text-stone-900 text-sm mb-1">Hiện tượng tồn tại lâu dài</h4>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                Tôn giáo là hiện tượng xã hội còn tồn tại lâu dài, <span class="text-red-700 font-medium">không thể xóa bỏ bằng mệnh lệnh hành chính</span>.
+                            </p>
+                        </div>
+
+                        <div class="border border-stone-200 rounded-xl p-4 bg-stone-50/40">
+                            <div class="text-xl mb-1">🕊️</div>
+                            <h4 class="font-bold text-stone-900 text-sm mb-1">Tự do tín ngưỡng</h4>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                Tôn trọng quyền tự do tín ngưỡng. Mọi người có quyền theo tôn giáo hoặc không theo tôn giáo một cách tự nguyện.
+                            </p>
+                        </div>
+
+                        <div class="border border-stone-200 rounded-xl p-4 bg-stone-50/40">
+                            <div class="text-xl mb-1">🤝</div>
+                            <h4 class="font-bold text-stone-900 text-sm mb-1">Đoàn kết toàn dân</h4>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                Đoàn kết giữa người có đạo và không có đạo nhằm mục tiêu tối cao: Xây dựng khối đại đoàn kết toàn dân tộc.
+                            </p>
+                        </div>
+
+                        <div class="border border-stone-200 rounded-xl p-4 bg-stone-50/40">
+                            <div class="text-xl mb-1">🛡️</div>
+                            <h4 class="font-bold text-stone-900 text-sm mb-1">Đấu tranh chống lợi dụng</h4>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                Không chống tôn giáo. Kiên quyết đấu tranh chống mê tín dị đoan và việc lợi dụng tôn giáo để chống phá Nhà nước.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-3.5 bg-amber-50/40 border border-amber-200/70 rounded-xl text-xs md:text-sm text-stone-600 leading-relaxed italic">
+                        Mặc dù có sự khác biệt về thế giới quan với chủ nghĩa Mác – Lênin, nhưng quan điểm của chủ nghĩa Mác – Lênin là tôn trọng quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân, không kỳ thị người theo đạo, đồng thời đấu tranh chống việc lợi dụng tôn giáo.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+  <!-- 2.9 PHẦN 5: PHÁT HUY NHỮNG GIÁ TRỊ TỐT ĐẸP CỦA TÔN GIÁO TRONG ĐỜI SỐNG HIỆN ĐẠI (ĐÃ TÍCH HỢP HÌNH ẢNH) -->
+    <section id="phat-huy-ton-giao" class="container mx-auto max-w-5xl px-4 pt-16 pb-16 border-b border-stone-300/60 scroll-mt-20">
+        
+        <!-- Tiêu đề lớn của Mục 5 -->
+        <div class="max-w-3xl mx-auto text-center mb-12">
+            <span class="text-[10px] font-bold text-amber-800 uppercase tracking-widest bg-amber-50 px-3 py-1 rounded-full border border-amber-200/60">Đóng góp xã hội đương đại</span>
+            <h2 class="text-xl md:text-2xl font-black text-stone-900 uppercase mt-3 tracking-tight">
+                Phát huy những giá trị tốt đẹp của tôn giáo trong đời sống hiện đại
+            </h2>
+            <div class="h-0.5 w-16 bg-amber-700 mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Khối dẫn nhập tổng quan -->
+        <div class="bg-stone-50 border border-stone-200/80 rounded-2xl p-6 mb-8 text-stone-700 text-xs md:text-sm leading-relaxed shadow-xs">
+            <p class="mb-4">
+                Trong quá trình xây dựng và phát triển đất nước, các tôn giáo ở Việt Nam không chỉ đáp ứng nhu cầu tín ngưỡng, tâm linh của một bộ phận nhân dân mà còn đóng góp tích cực vào các hoạt động xã hội. Đảng và Nhà nước luôn khẳng định cần phát huy những giá trị văn hóa, đạo đức tốt đẹp và các nguồn lực của tôn giáo phục vụ sự nghiệp xây dựng và bảo vệ Tổ quốc.
+            </p>
+            <div class="border-l-4 border-red-600 pl-4 py-1.5 my-4 bg-white rounded-r-xl border border-stone-200 shadow-3xs italic font-medium text-stone-900">
+                "Phát huy những giá trị văn hóa, đạo đức tốt đẹp và các nguồn lực của các tôn giáo cho sự nghiệp xây dựng và bảo vệ Tổ quốc." 
+                <span class="block text-[11px] font-bold text-stone-500 mt-1 not-italic">— Nghị quyết số 25-NQ/TW của Ban Chấp hành Trung ương Đảng</span>
+            </div>
+            <p>
+                Trong thực tiễn, những giá trị đó được thể hiện rõ nét thông qua phong trào thi đua yêu nước, hoạt động từ thiện nhân đạo, bảo vệ môi trường và tham gia phòng, chống dịch bệnh.
+            </p>
+        </div>
+
+        <!-- Lưới danh sách các tiểu mục từ 5.1 đến 5.4 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- 5.1. Phong trào thi đua yêu nước -->
+            <div class="bg-white border border-stone-200 hover:border-amber-600/40 rounded-2xl p-5 shadow-xs transition-all duration-300 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5 border-b border-stone-100 pb-2.5">
+                        <span class="text-lg">🤝</span>
+                        <h3 class="font-bold text-stone-900 text-sm">5.1. Phong trào thi đua yêu nước</h3>
+                    </div>
+                    
+                    <!-- Khối ảnh minh họa phong trào yêu nước -->
+                    <div class="overflow-hidden rounded-xl border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                        <img src="yeu_nuoc.jpg" alt="Phong trào thi đua yêu nước của các tôn giáo" class="w-full h-full object-cover">
+                    </div>
+
+                    <p class="text-stone-600 text-xs leading-relaxed">
+                        Một trong những đóng góp quan trọng của các tôn giáo ở Việt Nam là tích cực hưởng ứng các phong trào thi đua yêu nước, góp phần củng cố khối đại đoàn kết toàn dân tộc. Các khẩu hiệu như <span class="font-semibold text-stone-800">“Sống tốt đời, đẹp đạo”, “Kính Chúa yêu nước”, “Đồng hành cùng dân tộc”</span> đã trở thành phương châm hành động của nhiều tổ chức tôn giáo và tín đồ trên cả nước.
+                    </p>
+                    <p class="text-stone-600 text-xs leading-relaxed bg-stone-50 p-2.5 rounded-lg border border-stone-100">
+                        Đồng bào Công giáo đóng góp tích cực vào chương trình nông thôn mới, phát triển kinh tế tại Nam Định, Ninh Bình, Thái Bình, Đồng Nai. Phật giáo với tinh thần “hộ quốc an dân” tích cực vận động tăng ni, Phật tử tham gia an sinh xã hội.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 5.2. Hoạt động từ thiện, nhân đạo -->
+            <div class="bg-white border border-stone-200 hover:border-amber-600/40 rounded-2xl p-5 shadow-xs transition-all duration-300 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5 border-b border-stone-100 pb-2.5">
+                        <span class="text-lg">❤️</span>
+                        <h3 class="font-bold text-stone-900 text-sm">5.2. Hoạt động từ thiện, nhân đạo</h3>
+                    </div>
+
+                    <!-- Khối ảnh minh họa hoạt động từ thiện -->
+                    <div class="overflow-hidden rounded-xl border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                        <img src="tu_thien.jpg" alt="Hoạt động từ thiện nhân đạo tôn giáo" class="w-full h-full object-cover">
+                    </div>
+
+                    <p class="text-stone-600 text-xs leading-relaxed">
+                        Hoạt động từ thiện, nhân đạo là lĩnh vực thể hiện rõ nhất giá trị nhân văn của các tôn giáo. Hầu hết các tôn giáo đều đề cao lòng nhân ái, tình yêu thương con người và tinh thần giúp đỡ những người gặp khó khăn trong cuộc sống.
+                    </p>
+                    <p class="text-stone-600 text-xs leading-relaxed bg-stone-50 p-2.5 rounded-lg border border-stone-100">
+                        Giáo hội Phật giáo Việt Nam nổi bật với cứu trợ thiên tai, nhà tình thương, và hàng nghìn bếp ăn từ thiện. Song song đó, tổ chức <span class="font-semibold text-stone-800">Caritas Việt Nam</span> của Công giáo triển khai rộng khắp các chương trình chăm sóc trẻ em khó khăn, người khuyết tật, hỗ trợ hiệu quả an sinh xã hội.
+                    </p>
+                </div>
+                <!-- Tài liệu tham khảo mục 5.2 -->
+                <div class="mt-4 pt-3 border-t border-stone-100 flex flex-wrap gap-2">
+                    <a href="https://giacngo.vn/giao-hoi-phat-giao-viet-nam-keu-goi-cuu-tro-dong-bao-mien-trung-bi-thiet-hai-do-bao-so-10-bualoi-post77415.html" target="_blank" class="text-[10px] text-amber-800 bg-amber-50 px-2 py-1 rounded hover:bg-amber-100 transition-colors">🔗 Cứu trợ Miền Trung</a>
+                    <a href="https://vov.gov.vn/giao-hoi-phat-giao-vn-van-dong-cuu-tro-cac-tinh-lu-lut-mien-trung-dtnew-211605" target="_blank" class="text-[10px] text-amber-800 bg-amber-50 px-2 py-1 rounded hover:bg-amber-100 transition-colors">🔗 Vận động lũ lụt (VOV)</a>
+                </div>
+            </div>
+
+            <!-- 5.3. Bảo vệ môi trường -->
+            <div class="bg-white border border-stone-200 hover:border-amber-600/40 rounded-2xl p-5 shadow-xs transition-all duration-300 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5 border-b border-stone-100 pb-2.5">
+                        <span class="text-lg">🌱</span>
+                        <h3 class="font-bold text-stone-900 text-sm">5.3. Bảo vệ môi trường</h3>
+                    </div>
+
+                    <!-- Khối ảnh minh họa bảo vệ môi trường -->
+                    <div class="overflow-hidden rounded-xl border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                        <img src="bao_ve_moi_trung.jpg" alt="Tôn giáo tham gia bảo vệ môi trường" class="w-full h-full object-cover">
+                    </div>
+
+                    <p class="text-stone-600 text-xs leading-relaxed">
+                        Trong bối cảnh biến đổi khí hậu, ngày 2/12/2015, Ủy ban Trung ương MTTQ Việt Nam, Bộ TN&MT cùng 40 tổ chức tôn giáo đã ký kết chương trình phối hợp <span class="italic">“Phát huy vai trò các tôn giáo tham gia bảo vệ môi trường và ứng phó với biến đổi khí hậu”</span>.
+                    </p>
+                    <p class="text-stone-600 text-xs leading-relaxed bg-stone-50 p-2.5 rounded-lg border border-stone-100">
+                        Nhiều mô hình tiêu biểu ra đời như <span class="font-semibold text-stone-800">“Chùa xanh”, “Giáo xứ xanh”</span>. Các hoạt động trồng cây, phân loại rác tại nguồn, hạn chế rác thải nhựa dùng một lần tại Nam Định, Thái Bình, Đồng Nai góp phần thúc đẩy lối sống văn minh.
+                    </p>
+                </div>
+                <!-- Tài liệu tham khảo mục 5.3 -->
+                <div class="mt-4 pt-3 border-t border-stone-100 flex flex-wrap gap-2">
+                    <a href="https://nhandan.vn/phat-huy-vai-tro-cac-ton-giao-trong-bao-ve-moi-truong-ung-pho-bien-doi-khi-hau-post373731.html" target="_blank" class="text-[10px] text-emerald-800 bg-emerald-50 px-2 py-1 rounded hover:bg-emerald-100 transition-colors">🔗 Vai trò Tôn giáo (Báo Nhân Dân)</a>
+                </div>
+            </div>
+
+            <!-- 5.4. Phòng, chống dịch COVID-19 -->
+            <div class="bg-white border border-stone-200 hover:border-amber-600/40 rounded-2xl p-5 shadow-xs transition-all duration-300 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5 border-b border-stone-100 pb-2.5">
+                        <span class="text-lg">🛡️</span>
+                        <h3 class="font-bold text-stone-900 text-sm">5.4. Phòng, chống dịch COVID-19</h3>
+                    </div>
+
+                    <!-- Khối ảnh minh họa phòng chống dịch -->
+                    <div class="overflow-hidden rounded-xl border border-stone-200/80 aspect-[16/10] bg-stone-100">
+                        <img src="phong_chong_dich.jpg" alt="Tình nguyện viên tôn giáo phòng chống dịch" class="w-full h-full object-cover">
+                    </div>
+
+                    <p class="text-stone-600 text-xs leading-relaxed">
+                        Đại dịch COVID-19 là minh chứng rõ nét cho trách nhiệm xã hội của các tổ chức tôn giáo. Giáo hội Phật giáo Việt Nam tích cực quyên góp vật tư y tế, lập bếp ăn thiện nguyện cung cấp hàng chục nghìn suất cơm miễn phí tại TP.HCM, Bình Dương, Đồng Nai cho lực lượng tuyến đầu.
+                    </p>
+                    <p class="text-stone-600 text-xs leading-relaxed bg-stone-50 p-2.5 rounded-lg border border-stone-100">
+                        Hệ thống Caritas hỗ trợ khẩn cấp nhóm yếu thế. Nhiều tu viện, nhà dòng tự nguyện làm nơi cách ly tập trung. Hàng nghìn chức sắc, tu sĩ đã trực tiếp dấn thân tham gia tuyến đầu, thể hiện rõ tinh thần nhân ái và truyền thống đồng hành cùng dân tộc.
+                    </p>
+                </div>
+                <!-- Tài liệu tham khảo mục 5.4 -->
+                <div class="mt-4 pt-3 border-t border-stone-100 flex flex-wrap gap-2">
+                    <a href="https://tphcm.chinhphu.vn/gan-300-tinh-nguyen-vien-cac-ton-giao-tham-gia-chong-dich-10121686.htm" target="_blank" class="text-[10px] text-blue-800 bg-blue-50 px-2 py-1 rounded hover:bg-blue-100 transition-colors">🔗 Tình nguyện viên Tôn giáo</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- 5. PHẦN TIMELINE TƯƠNG TÁC -->
+    <section id="timeline" class="container mx-auto max-w-5xl px-4 pt-12 border-b border-stone-300/60 scroll-mt-20">
+        <h2 class="text-xl font-bold text-stone-900 mb-2 text-center uppercase tracking-wide">
+            Dòng thời gian lịch sử tôn giáo
+        </h2>
+        <p class="text-center text-xs text-stone-500 italic mb-8">Mẹo: Bấm chọn giai đoạn để lọc nhanh, bấm trực tiếp vào từng thẻ sự kiện để xem chi tiết.</p>
+        
+        <!-- Thanh bộ lọc nội dung theo GIAI ĐOẠN -->
+        <div class="flex flex-wrap justify-center gap-2 bg-stone-200/60 p-2.5 rounded-xl border border-stone-300/80 shadow-sm backdrop-blur-sm mb-10">
+            <button onclick="filterCategory('all')" id="btn-all" class="tab-btn px-3 py-2 text-xs md:text-sm font-bold rounded-lg bg-red-700 text-white shadow-md shadow-red-700/10 transition-all">
+                Tất cả thời kỳ
+            </button>
+            <button onclick="filterCategory('gd-1')" id="btn-gd-1" class="tab-btn px-3 py-2 text-xs md:text-sm font-medium rounded-lg bg-stone-100 hover:bg-stone-300 text-stone-700 border border-stone-300/50 transition-all">
+                1945 – 1954
+            </button>
+            <button onclick="filterCategory('gd-2')" id="btn-gd-2" class="tab-btn px-3 py-2 text-xs md:text-sm font-medium rounded-lg bg-stone-100 hover:bg-stone-300 text-stone-700 border border-stone-300/50 transition-all">
+                1954 – 1975
+            </button>
+            <button onclick="filterCategory('gd-3')" id="btn-gd-3" class="tab-btn px-3 py-2 text-xs md:text-sm font-medium rounded-lg bg-stone-100 hover:bg-stone-300 text-stone-700 border border-stone-300/50 transition-all">
+                1975 – 1986
+            </button>
+            <button onclick="filterCategory('gd-4')" id="btn-gd-4" class="tab-btn px-3 py-2 text-xs md:text-sm font-medium rounded-lg bg-stone-100 hover:bg-stone-300 text-stone-700 border border-stone-300/50 transition-all">
+                1986 – Nay
+            </button>
+        </div>
+
+        <!-- Khung hiển thị danh sách thẻ sự kiện -->
+        <div id="content-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+            
+            <!-- GIAI ĐOẠN 1945 - 1954 -->
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-1">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Tháng 9/1945</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1945-1954</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Sắc lệnh số 35/SL & Phiên họp đầu tiên</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Chủ tịch Hồ Chí Minh đề nghị tuyên bố "Tín ngưỡng tự do và lương giáo đoàn kết". Sắc lệnh 35/SL khẳng định các cơ sở tôn giáo được tôn trọng, không được xâm phạm.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Chi tiết bối cảnh:</strong> Diễn ra vào ngày 3/9/1945 ngay phiên họp đầu tiên của Chính phủ Lâm thời. Ngày 20/9/1945 Sắc lệnh chính thức ra đời đặt nền móng pháp lý đầu tiên để bảo đảm tự do tín ngưỡng vững chắc.
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-1">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Năm 1946</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1945-1954</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Hiến pháp đầu tiên năm 1946</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được thông qua, chính thức luật hóa quyền tự do tín ngưỡng tại Điều 10.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Nội dung Điều 10:</strong> Khẳng định rõ: "Công dân Việt Nam có quyền tự do ngôn luận, tự do xuất bản, tự do tổ chức và hội họp, tự do tín ngưỡng...".
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-1">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Tháng 5/1951</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1945-1954</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Thành lập Tổng hội Phật giáo Việt Nam</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Sự kiện hợp nhất quan trọng của Phật giáo diễn ra tại chùa Từ Đàm (Huế), quy tụ đại biểu cả 3 miền Nam - Trung - Bắc.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Chi tiết:</strong> Từ ngày 6 đến 9/5/1951, 51 đại biểu của 6 tập đoàn Tăng già và Cư sĩ họp thành lập Tổng hội Phật giáo Việt Nam, do Hòa thượng Thích Tịnh Khiết làm Hội chủ.
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIAI ĐOẠN 1954 - 1975 -->
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-2">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Năm 1954 – 1955</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1954-1975</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Làn sóng di cư tôn giáo lịch sử</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Sau Hiệp định Giơ-nê-vơ, khoảng hơn 800.000 đồng bào Công giáo từ miền Bắc di cư vào miền Nam, làm thay đổi sâu sắc bản đồ tôn giáo.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Hệ quả:</strong> Biến động mang tính lịch sử đặc thù làm thay đổi sâu sắc cấu trúc nhân khẩu học tôn giáo giữa hai miền trong bối cảnh đất nước bị chia cắt.
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-2">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Tháng 6 & 8/1955</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1954-1975</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Sắc lệnh 234/SL & Thành lập Ban Tôn giáo</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Thành lập Ban Tôn giáo Chính phủ để thực hiện chính sách. Ban hành Sắc lệnh 234/SL do Chủ tịch Hồ Chí Minh ký quy định chi tiết về tự do tín ngưỡng.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Ý nghĩa văn bản:</strong> Sắc lệnh 234/SL là văn bản pháp lý toàn diện đầu tiên quy định cụ thể quyền tự do tôn giáo và trách nhiệm của tu sĩ, tín đồ tại miền Bắc.
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-2">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Năm 1963</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1954-1975</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Biến cố Phật giáo miền Nam năm 1963</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Phong trào đấu tranh chống chính sách kỳ thị tôn giáo của Ngô Đình Diệm bùng nổ. Hòa thượng Thích Quảng Đức tự thiêu tại Sài Gòn gây chấn động.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Kết quả lịch sử:</strong> Đỉnh điểm tự thiêu vào ngày 11/6/1963 đã tạo tiếng vang chấn động thế giới, thúc đẩy mạnh mẽ sự sụp đổ của chế độ độc tài Ngô Đình Diệm vào cuối năm 1963.
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIAI ĐOẠN 1975 - 1986 -->
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-3">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Năm 1980</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1975-1986</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Thành lập HĐGMVN & Thư chung 1980</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Hội đồng Giám mục Việt Nam (Công giáo) ra đời, xác định đường hướng mục vụ lịch sử gắn liền cùng đất nước.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Châm ngôn lịch sử:</strong> Khẳng định đường hướng hoạt động: "Sống Phúc âm giữa lòng dân tộc để phục vụ hạnh phúc của đồng bào".
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-3">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Tháng 11/1981</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1975-1986</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Thành lập Giáo hội Phật giáo Việt Nam</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Chấm dứt tình trạng phân mảnh, thống nhất 9 tổ chức, hệ phái Phật giáo cả nước vào một giáo hội duy nhất tại Đại hội chùa Quán Sứ (Hà Nội).</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Phương châm hoạt động:</strong> Thống nhất hoạt động bền vững cho đến tận ngày nay dưới phương châm hành động: "Đạo pháp - Dân tộc - Chủ nghĩa xã hội".
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIAI ĐOẠN 1986 ĐẾN NAY -->
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-4">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Năm 1990 & 2003</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1986 - Nay</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Nghị quyết 24 & Nghị quyết 25 của Đảng</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Các nghị quyết mang tính bước ngoặt, nhìn nhận tôn giáo là nhu cầu tinh thần lâu dài và là nguồn lực thúc đẩy phát triển đất nước.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Nội dung cốt lõi:</strong> Nghị quyết 24 (1990) khẳng định: "Tôn giáo là vấn đề còn tồn tại lâu dài. Tín ngưỡng, tôn giáo là nhu cầu tinh thần của một bộ phận nhân dân".
+                    </div>
+                </div>
+            </div>
+
+            <!-- SỬA LỖI & HOÀN THIỆN THẺ NĂM 2016 -->
+            <div onclick="toggleContent(this)" class="card bg-white border border-stone-300 rounded-2xl p-6 hover:border-red-700 shadow-sm hover:shadow-md cursor-pointer transition-all duration-300 flex flex-col justify-between" data-category="gd-4">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-amber-800 tracking-wider uppercase">Năm 2016</span>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 bg-stone-100 text-stone-700 text-[11px] font-bold rounded-full border border-stone-300">1986 - Nay</span>
+                            <span class="arrow-icon text-stone-400 text-xs transition-transform duration-300">▼</span>
+                        </div>
+                    </div>
+                    <h3 class="text-base font-bold text-stone-900 mb-2">Thông qua Luật Tín ngưỡng, Tôn giáo</h3>
+                    <p class="text-stone-600 text-xs leading-relaxed">Quốc hội nước CHXHCN Việt Nam thông qua bộ luật chính thức, cụ thể hóa tinh thần bảo vệ quyền tự do tôn giáo của Hiến pháp năm 2013.</p>
+                    <div class="details-content hidden mt-3 pt-3 border-t border-stone-200 text-stone-600 text-xs leading-relaxed bg-stone-50 p-2 rounded">
+                        <strong>Ý nghĩa:</strong> Đánh dấu mốc quan trọng trong việc hoàn thiện hệ thống pháp luật tôn giáo, tạo hành lang pháp lý minh bạch giúp các tổ chức tôn giáo hoạt động thuận lợi, gắn bó gắn kết cùng khối đại đoàn kết toàn dân tộc.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 6. PHẦN NGUỒN THAM KHẢO & PHỤ LỤC -->
+    <section id="nguon-tham-khao" class="container mx-auto max-w-5xl px-4 pt-12 pb-16 scroll-mt-20">
+        <h2 class="text-xl font-bold text-stone-900 mb-4 uppercase tracking-wide text-center">
+            Nguồn tài liệu tham khảo
+        </h2>
+        <div class="bg-stone-100 border border-stone-300 rounded-xl p-5 max-w-3xl mx-auto space-y-4">
+            
+            <ul class="list-decimal list-inside text-xs md:text-sm text-stone-600 space-y-2.5 leading-relaxed border-b border-stone-200 pb-4">
+                <li>Văn kiện Ban Tôn giáo Chính phủ — Bộ Nội vụ nước CHXHCN Việt Nam.</li>
+                <li>Hiến pháp nước Việt Nam Dân chủ Cộng hòa (1946) & Hiến pháp nước CHXHCN Việt Nam (2013).</li>
+                <li>Nghị quyết số 25-NQ/TW của Ban Chấp hành Trung ương Đảng về công tác tôn giáo trong tình hình mới.</li>
+                <li>Giáo trình Chủ nghĩa xã hội khoa học — Hội đồng Trung ương chỉ đạo biên soạn giáo trình quốc gia các môn khoa học mác-lênin.</li>
+            </ul>
+
+            <div class="text-xs md:text-sm text-stone-700 space-y-3">
+                <p class="font-bold text-stone-900 uppercase text-[11px] tracking-wider text-amber-800">🔗 Tài liệu và cổng thông tin điện tử bổ sung:</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-[11px] md:text-xs text-stone-600">
+                    <div class="space-y-1.5">
+                        <p class="font-semibold text-stone-800">☸️ Phật giáo:</p>
+                        <a href="https://vuonhoaphatgiao.com/phat-hoc/tinh-do-tong/vai-net-ve-phap-mon-tinh-do-va-hanh-tri-tinh-do-tai-viet-nam/" target="_blank" class="block text-red-800 hover:underline break-all">Vườn Hoa Phật Giáo - Pháp môn Tịnh Độ tại VN</a>
+                        <a href="https://minhducpc.vn/tai-hinh-nen-phat-ve-may-mien-phi.html" target="_blank" class="block text-red-800 hover:underline break-all">Minh Đức PC - Tư liệu hình ảnh Phật Giáo</a>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <p class="font-semibold text-stone-800">✝️ Công giáo:</p>
+                        <a href="https://saigonthienphuc.com/y-nghia-cua-thanh-le/" target="_blank" class="block text-red-800 hover:underline break-all">Sài Gòn Thiên Phúc - Ý nghĩa của Thánh Lễ</a>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <p class="font-semibold text-stone-800">📖 Tin Lành:</p>
+                        <a href="https://httlsaigon.org/duong-linh/giai-dap-thac-mac/dao-tin-lanh-co-phai-la-dao-cua-my/" target="_blank" class="block text-red-800 hover:underline break-all">HTTL Sài Gòn - Giải đáp về nguồn gốc đạo Tin Lành</a>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <p class="font-semibold text-stone-800">👁️ Cao Đài:</p>
+                        <a href="https://tapchinghiencuuphathoc.vn/khai-luoc-dao-cao-dai.html" target="_blank" class="block text-red-800 hover:underline break-all">Tạp chí Nghiên cứu Phật học - Khái lược đạo Cao Đài</a>
+                    </div>
+
+                    <div class="space-y-1.5 sm:col-span-2 pt-1 border-t border-stone-200/60">
+                        <p class="font-semibold text-stone-800">🤝 Phong trào xã hội & Thi đua yêu nước:</p>
+                        <a href="https://dttg.thoibaotaichinhvietnam.vn/dong-bao-cong-giao-da-tich-cuc-tham-gia-cac-phong-trao-thi-dua-yeu-nuoc-142022.html" target="_blank" class="block text-red-800 hover:underline break-all">Thời báo Tài chính - Đồng bào Công giáo tham gia phong trào yêu nước</a>
+                        <a href="https://vienphapluat.vn/hoan-thien-phap-luat-ve-hoat-dong-xa-hoi-tu-thien-cua-cac-ton-giao-viet-nam-trong-tinh-hinh-hien-nay-nd311661.html" target="_blank" class="block text-red-800 hover:underline break-all">Viện Pháp luật - Hoàn thiện pháp luật về từ thiện tôn giáo</a>
+                        <a href="https://ttdn.vn/bao-dam-an-ninh-moi-truong-phuc-vu-phat-trien-ben-vung-dat-nuoc/ton-giao-viet-nam-tham-gia-bao-ve-moi-truong-100169" target="_blank" class="block text-red-800 hover:underline break-all">Thông tin Đối ngoại - Tôn giáo Việt Nam tham gia bảo vệ môi trường</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 text-center py-6 border-t border-stone-800 text-xs">
+        <div class="container mx-auto max-w-5xl px-4">
+            <p class="font-bold text-stone-300 uppercase tracking-wider mb-1">Dự án số hóa học tập sáng tạo — Chương 6</p>
+            <p>&copy; 2026 Trang web được thiết kế tối ưu bằng Tailwind CSS. Phát triển phục vụ mục đích nghiên cứu học tập.</p>
+        </div>
+    </footer>
+
+    <script>
+        /**
+         * Hàm xử lý Bấm mở rộng / Thu gọn nội dung chi tiết (Accordion Toggle)
+         * Áp dụng chung cho phần Nguồn gốc, Tôn giáo lớn và các Thẻ sự kiện trong Timeline
+         */
+        function toggleContent(element) {
+            const details = element.querySelector('.details-content');
+            const arrow = element.querySelector('.arrow-icon');
+            
+            if (details) {
+                if (details.classList.contains('hidden')) {
+                    details.classList.remove('hidden');
+                    if (arrow) arrow.style.transform = 'rotate(180deg)';
+                } else {
+                    details.classList.add('hidden');
+                    if (arrow) arrow.style.transform = 'rotate(0deg)';
+                }
+            }
+        }
+
+        /**
+         * Hàm xử lý Bộ lọc Thẻ sự kiện theo Giai đoạn Lịch sử
+         */
+        function filterCategory(category) {
+            // 1. Tìm tất cả các thẻ sự kiện có class 'card'
+            const cards = document.querySelectorAll('#content-grid .card');
+            
+            cards.forEach(card => {
+                // Nếu chọn 'all' hoặc danh mục của thẻ trùng khớp với bộ lọc
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex'; // Hiển thị lại thẻ
+                } else {
+                    card.style.display = 'none'; // Ẩn thẻ không liên quan
+                }
+            });
+
+            // 2. Cập nhật lại trạng thái giao diện của các nút bấm bộ lọc
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                // Đưa tất cả nút về trạng thái thường
+                btn.classList.remove('bg-red-700', 'text-white', 'shadow-md', 'shadow-red-700/10', 'font-bold');
+                btn.classList.add('bg-stone-100', 'hover:bg-stone-300', 'text-stone-700', 'font-medium');
+            });
+
+            // Kích hoạt làm nổi bật nút hiện tại đang được chọn
+            const activeBtn = document.getElementById(`btn-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-stone-100', 'hover:bg-stone-300', 'text-stone-700', 'font-medium');
+                activeBtn.classList.add('bg-red-700', 'text-white', 'shadow-md', 'shadow-red-700/10', 'font-bold');
+            }
+        }
+    </script>
+</body>
+</html>
